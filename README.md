@@ -4,6 +4,18 @@
 
 **[下载与更新记录](https://github.com/MrCashmere/hyoushe/releases)** · [反馈问题](https://github.com/MrCashmere/hyoushe/issues) · [第三方 API 说明](https://github.com/MrCashmere/hyoushe/blob/main/THIRD_PARTY_APIs.md) · [开源致谢](https://github.com/MrCashmere/hyoushe/blob/main/ACKNOWLEDGMENTS.md)
 
+## 功能更新暂停说明（或许将转为 LTS？）
+
+出于各种原因，同时也想自豪地宣布：本项目在 **`3.0.2`** 版本中，已经实现了 **高达 99.99%** 的功能可用性。
+
+此前一些“古早”且充满妥协的页面，现已全部翻修为 **Material Design 3 与 HarmonyOS ArkUI 奇妙融合**的全新视觉风格。当然，我也为不喜欢 MD3 风格的各位开拓者、旅行者、绳匠、舰长、种星人以及律师小姐们（排名不分先后，想到哪写到哪）留好了**关闭选项**，甚至各种样式都支持 DIY——顺带一提，这一通折腾下来，我也算彻底悟透“屎山代码”是怎么诞生的了 XD。
+
+因此，就在今天——**2026年12月18日（星栖日）**，我决定~~该平A了~~开启一场不定期的休假：
+* **日常维护照常**：假期期间仍会保持基础维护，遇到 Bug 欢迎随时提交 **Issue**。
+* **功能建议开放**：新功能需求同样可以提 Issue，万一哪天手痒想写了，可能顺手就搞定了。
+* **节奏调整**：本公告仅代表短期内不会再保持 **1~10 天一更**的高频功能产出，敬请谅解。
+
+
 ## 下载与安装
 
 米悠社是闭源项目，本仓库用于分发安装包、记录更新和收集反馈。
