@@ -34,7 +34,6 @@
 - [GuGuMur/nonebot-plugin-skland-arksign](https://github.com/GuGuMur/nonebot-plugin-skland-arksign) — MIT
 - [TomyJan/Kuro-API-Collection](https://github.com/TomyJan/Kuro-API-Collection) — MPL-2.0
 - [mxyooR/Kuro_login](https://github.com/mxyooR/Kuro_login) — MIT
-- [MF-Dust/NTE-Auto-Sign](https://github.com/MF-Dust/NTE-Auto-Sign) — MIT
 
 ## 生态索引（功能对照参考，未使用其源码）
 
