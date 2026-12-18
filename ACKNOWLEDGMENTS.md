@@ -6,15 +6,24 @@
 
 - [NTE-Auto-Sign](https://github.com/MF-Dust/NTE-Auto-Sign) — MIT — 整个检入工作区，Python 签到工具
 - [skyland-auto-sign](https://github.com/skyland-auto-sign) — MIT — `SmDevice.ets` 逐位移植了 `SecuritySm.py`
+- [OpenTabs](https://github.com/MrCashmere/opentabs) - Apache-2.0 - 带智感握姿的沉浸光感底栏，使用了部分Android Liquid Glass的特性
 
 ## 数据 / 文档级使用（API对照用）
 
 - [https://github.com/UIGF-org/mihoyo-api-sdk](https://github.com/UIGF-org/mihoyo-api-sdk) — MIT — 对照接口文档
 
+## 设计规范与 UI 参考
+
+- [Material Design 3 (m3.material.io)](https://m3.material.io/) — Google 官方设计规范（布局、色彩、动效与交互体系参考）
+- [material-foundation/material-color-utilities](https://github.com/material-foundation/material-color-utilities) — Apache-2.0 — Material You / MD3 动态取色与 HCT 色彩空间算法
+- [google/material-design-icons](https://github.com/google/material-design-icons) — Apache-2.0 — Material Symbols / Icons 图标资源与规范
+- [material-components/material-components-android](https://github.com/material-components/material-components-android) — Apache-2.0 — MD3 组件状态、圆角、阴影与视觉参数参考
+- [Android Liquid Glass](https://github.com/Kyant0/AndroidLiquidGlass) - Apache-2.0 - 类液态玻璃设计参考
+
 ## 运行时下载数据集
 
 - [BTMuli/TeyvatGuide](https://github.com/BTMuli/TeyvatGuide) — MIT — 历史卡池数据集（通过 jsDelivr 下载 `gacha.json`）
-- [UIGF 公开字典接口](https://api.uigf.org/dict/genshin/chs.json)  — MIT — UIGF 项目的一部分
+- [UIGF 公开字典接口](https://api.uigf.org/dict/genshin/chs.json) — MIT — UIGF 项目的一部分
 
 注意：历史卡池数据集并不依赖以上项目，我们使用了其标准并基于官方wiki建立了自己的内置数据集。**非原神部分**使用的是我们的自建数据集。
 
