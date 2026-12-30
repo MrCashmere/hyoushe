@@ -4,9 +4,13 @@
 
 **[下载与更新记录](https://github.com/MrCashmere/hyoushe/releases)** · [反馈问题](https://github.com/MrCashmere/hyoushe/issues) · [第三方 API 说明](https://github.com/MrCashmere/hyoushe/blob/main/THIRD_PARTY_APIs.md) · [开源致谢](https://github.com/MrCashmere/hyoushe/blob/main/ACKNOWLEDGMENTS.md)
 
+## 预发布版本说明
+
+Pre-release 版本仅为测试某些布局、功能，不保证该版本新增的内容会被合并到下一个Release版本
+
 ## 功能更新暂停说明（或许将转为 LTS？）
 
-出于各种原因，同时也想自豪地宣布：本项目在 **`3.0.2`** 版本中，已经实现了 **高达 99.99%** 的功能可用性。
+出于各种原因，同时也想自豪地宣布：本项目在 **`3.0.4`** 版本中，已经实现了 **高达 99.99%** 的功能可用性。
 
 此前一些“古早”且充满妥协的页面，现已全部翻修为 **Material Design 3 与 HarmonyOS ArkUI 奇妙融合**的全新视觉风格。当然，我也为不喜欢 MD3 风格的各位开拓者、旅行者、绳匠、舰长、种星人以及律师小姐们（排名不分先后，想到哪写到哪）留好了**关闭选项**，甚至各种样式都支持 DIY——顺带一提，这一通折腾下来，我也算彻底悟透“屎山代码”是怎么诞生的了 XD。
 
